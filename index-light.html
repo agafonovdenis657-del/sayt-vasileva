@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="ru" data-theme="light" data-theme-locked="true">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>trash — главная (светлая тема)</title>
+    <meta name="description" content="Светлая тема главной страницы trash — маркетплейса электроники и умных гаджетов." />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Перейти к контенту</a>
+
+    <header class="header">
+      <div class="container">
+        <div class="header__bar">
+          <a class="logo" href="index-light.html" aria-label="trash — главная (светлая)">
+            <svg class="logo__mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Логотип trash">
+              <defs>
+                <linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#7c3aed" />
+                  <stop offset="1" stop-color="#38bdf8" />
+                </linearGradient>
+              </defs>
+              <rect x="6" y="6" width="52" height="52" rx="18" fill="url(#lg2)" opacity="0.20" />
+              <path d="M20 24h24l-6 20H26z" fill="rgba(11,18,32,.92)" />
+              <path d="M26 24l3-6h6l3 6" fill="rgba(11,18,32,.92)" />
+              <rect x="24" y="30" width="16" height="2" fill="rgba(124,58,237,.55)" />
+              <rect x="24" y="35" width="16" height="2" fill="rgba(56,189,248,.55)" />
+            </svg>
+            <span class="logo__text">
+              <span class="logo__name">trash</span>
+              <span class="logo__tag">light theme</span>
+            </span>
+          </a>
+
+          <nav class="nav" aria-label="Навигация">
+            <div class="nav__links">
+              <a class="nav__link" href="#search">Поиск</a>
+              <a class="nav__link" href="catalog.html">Каталог</a>
+              <a class="nav__link" href="account.html">Личный кабинет</a>
+            </div>
+          </nav>
+
+          <div class="header__actions">
+            <a class="btn btn--ghost" href="index.html" aria-label="Перейти на тёмную тему">Тёмная</a>
+            <button class="btn burger" type="button" data-burger aria-label="Открыть меню" aria-expanded="false">
+              <svg class="icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="mobile-menu" data-mobile-menu aria-hidden="true">
+          <div class="mobile-menu__inner">
+            <div class="mobile-menu__links">
+              <a href="#search">Поиск</a>
+              <a href="catalog.html">Каталог товаров</a>
+              <a href="account.html">Личный кабинет</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container">
+          <div class="hero__grid">
+            <div class="hero__panel">
+              <div class="hero__copy">
+                <h1 class="hero__title">Светлая тема — тот же стиль, другой характер</h1>
+                <p class="hero__subtitle">Больше воздуха, контрастные карточки и мягкие тени — удобно для дневной работы.</p>
+                <div class="hero__cta">
+                  <a class="btn btn--primary" href="catalog.html">Перейти в каталог</a>
+                  <a class="btn" href="register.html">Регистрация</a>
+                  <a class="btn btn--ghost" href="index.html">Тёмная версия</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero__panel" data-slider aria-label="Хиты продаж">
+              <div class="slider">
+                <div class="slider__frame">
+                  <div class="slider__slides" data-slider-track>
+                    <article class="slide" data-slide>
+                      <div class="slide__img">
+                        <img src="https://images.unsplash.com/photo-1476357471311-43c0db9fb2b4?auto=format&fit=crop&w=400&q=70" alt="Смартфон Neo X1" width="120" height="120" />
+                      </div>
+                      <div class="slide__meta">
+                        <p class="slide__name">Neo X1</p>
+                        <p class="slide__price">49 990 ₽</p>
+                        <a class="btn btn--primary" href="catalog.html">Купить</a>
+                      </div>
+                    </article>
+                    <article class="slide" data-slide>
+                      <div class="slide__img">
+                        <img src="https://images.unsplash.com/photo-1764755932155-dabbee87df7e?auto=format&fit=crop&w=400&q=70" alt="Ноутбук Orbit Air 14" width="120" height="120" />
+                      </div>
+                      <div class="slide__meta">
+                        <p class="slide__name">Orbit Air 14</p>
+                        <p class="slide__price">89 990 ₽</p>
+                        <a class="btn btn--primary" href="catalog.html">Купить</a>
+                      </div>
+                    </article>
+                    <article class="slide" data-slide>
+                      <div class="slide__img">
+                        <img src="https://images.unsplash.com/photo-1646035511944-16212f180ba7?auto=format&fit=crop&w=400&q=70" alt="Смарт-часы Pulse S" width="120" height="120" />
+                      </div>
+                      <div class="slide__meta">
+                        <p class="slide__name">Pulse S</p>
+                        <p class="slide__price">14 990 ₽</p>
+                        <a class="btn btn--primary" href="catalog.html">Купить</a>
+                      </div>
+                    </article>
+                  </div>
+                </div>
+
+                <div class="slider__controls" aria-label="Управление слайдером">
+                  <div class="dots" aria-label="Индикаторы слайдов">
+                    <button class="dot" type="button" data-dot aria-current="true" aria-label="Слайд 1"></button>
+                    <button class="dot" type="button" data-dot aria-current="false" aria-label="Слайд 2"></button>
+                    <button class="dot" type="button" data-dot aria-current="false" aria-label="Слайд 3"></button>
+                  </div>
+                  <div style="display:flex; gap:10px">
+                    <button class="btn" type="button" data-prev aria-label="Предыдущий слайд">Назад</button>
+                    <button class="btn" type="button" data-next aria-label="Следующий слайд">Вперёд</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="search">
+        <div class="container">
+          <div class="section__head">
+            <div>
+              <h2 class="section__title">Быстрый поиск по категориям</h2>
+              <p class="section__hint">Подсказки — в списке ниже.</p>
+            </div>
+          </div>
+
+          <div class="hero__panel" style="padding:14px">
+            <div class="quick-search">
+              <div class="field">
+                <label class="label" for="category2">Категория</label>
+                <input class="input" id="category2" name="category" list="category-suggestions" placeholder="Например: Смартфоны" data-category-input />
+                <datalist id="category-suggestions"></datalist>
+              </div>
+              <button class="btn btn--primary" type="button" data-category-go>Найти</button>
+              <div class="hint-row" aria-label="Популярные категории">
+                <button class="chip" type="button" data-chip="Смартфоны">Смартфоны</button>
+                <button class="chip" type="button" data-chip="Ноутбуки">Ноутбуки</button>
+                <button class="chip" type="button" data-chip="Смарт-часы">Смарт‑часы</button>
+                <button class="chip" type="button" data-chip="Наушники">Наушники</button>
+                <button class="chip" type="button" data-chip="Умный дом">Умный дом</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__col">
+            <h3>Связь</h3>
+            <div class="footer__list">
+              <a href="tel:88005553535">8-800-555-35-35</a>
+              <a href="mailto:trash@zone.ru">trash@zone.ru</a>
+              <button class="btn" type="button" data-theme-toggle>
+                Тема: <span data-theme-text>Тёмная</span>
+              </button>
+            </div>
+          </div>
+          <div class="footer__col">
+            <h3>Навигация</h3>
+            <div class="footer__list">
+              <a href="index.html">Главная (тёмная)</a>
+              <a href="catalog.html">Каталог</a>
+              <a href="login.html">Авторизация</a>
+              <a href="register.html">Регистрация</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer__note">Светлая тема — отдельная страница по требованию ТЗ.</div>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>
+

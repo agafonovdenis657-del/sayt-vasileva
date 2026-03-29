@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>trash — личный кабинет</title>
+    <meta name="description" content="Личный кабинет пользователя trash: профиль, история покупок, настройки." />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Перейти к личному кабинету</a>
+
+    <header class="header">
+      <div class="container">
+        <div class="header__bar">
+          <a class="logo" href="index.html" aria-label="trash — главная">
+            <svg class="logo__mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="lga" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#7c3aed" />
+                  <stop offset="1" stop-color="#38bdf8" />
+                </linearGradient>
+              </defs>
+              <rect x="6" y="6" width="52" height="52" rx="18" fill="url(#lga)" opacity="0.22" />
+              <path d="M20 24h24l-6 20H26z" fill="rgba(229,231,235,.92)" />
+              <path d="M26 24l3-6h6l3 6" fill="rgba(229,231,235,.92)" />
+            </svg>
+            <span class="logo__text">
+              <span class="logo__name">trash</span>
+              <span class="logo__tag">личный кабинет</span>
+            </span>
+          </a>
+
+          <nav class="nav" aria-label="Навигация">
+            <div class="nav__links">
+              <a class="nav__link" href="catalog.html">Каталог</a>
+              <a class="nav__link" href="index.html#search">Поиск</a>
+              <a class="nav__link" href="admin.html">Админ‑панель</a>
+            </div>
+          </nav>
+
+          <div class="header__actions">
+            <button class="btn" type="button" data-theme-toggle>Тема: <span data-theme-text>Светлая</span></button>
+            <button class="btn burger" type="button" data-burger aria-label="Открыть меню" aria-expanded="false">
+              <svg class="icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="mobile-menu" data-mobile-menu aria-hidden="true">
+          <div class="mobile-menu__inner">
+            <div class="mobile-menu__links">
+              <a href="catalog.html">Каталог</a>
+              <a href="index.html#search">Поиск</a>
+              <a href="admin.html">Админ‑панель</a>
+              <a href="login.html">Выйти</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="account">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h1 class="section__title" style="font-size:22px; margin:0">Личный кабинет</h1>
+            <p class="section__hint" style="margin:8px 0 0">Данные пользователя и история покупок (контент‑пример).</p>
+          </div>
+          <a class="btn btn--danger" href="login.html">Выйти</a>
+        </div>
+
+        <div class="account__grid">
+          <section class="panel" aria-label="Информация о пользователе">
+            <div class="panel__body">
+              <h2 class="panel__title" style="font-size:18px">Информация о пользователе</h2>
+              <p class="panel__subtitle">E-mail, фамилия, имя, дата рождения, номер телефона.</p>
+              <div class="grid" style="grid-template-columns:1fr">
+                <div class="benefit" style="align-items:center">
+                  <div class="benefit__icon" aria-hidden="true">
+                    <svg class="icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M12 12a4.2 4.2 0 1 0-4.2-4.2A4.2 4.2 0 0 0 12 12z" fill="currentColor" opacity=".85"/>
+                      <path d="M4 21a8 8 0 0 1 16 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="benefit__title" style="margin:0">Агафонов Денис</p>
+                    <p class="benefit__text" style="margin:6px 0 0">E-mail: agafd@example.com • Дата рождения: 12.03.1997 • Телефон: +7 999 000‑00‑00</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel" aria-label="История покупок">
+            <div class="panel__body">
+              <h2 class="panel__title" style="font-size:18px">История покупок</h2>
+              <p class="panel__subtitle">Дата покупки, название устройств, стоимость.</p>
+              <table class="table" aria-label="Таблица покупок">
+                <thead>
+                  <tr>
+                    <th>Дата</th>
+                    <th>Устройство</th>
+                    <th>Стоимость</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>15.02.2026</td>
+                    <td>Wave Pro</td>
+                    <td>9 990 ₽</td>
+                  </tr>
+                  <tr>
+                    <td>03.03.2026</td>
+                    <td>Pulse S</td>
+                    <td>14 990 ₽</td>
+                  </tr>
+                  <tr>
+                    <td>18.03.2026</td>
+                    <td>Orbit Air 14</td>
+                    <td>89 990 ₽</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="panel" aria-label="Настройки профиля">
+            <div class="panel__body">
+              <h2 class="panel__title" style="font-size:18px">Настройки профиля</h2>
+              <p class="panel__subtitle">Основные действия для управления аккаунтом.</p>
+              <div class="hero__cta">
+                <button class="btn btn--primary" type="button">Сменить пароль</button>
+                <a class="btn" href="catalog.html">Перейти в каталог</a>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__col">
+            <h3>Связь</h3>
+            <div class="footer__list">
+              <a href="tel:88005553535">8-800-555-35-35</a>
+              <a href="mailto:trash@zone.ru">trash@zone.ru</a>
+            </div>
+          </div>
+          <div class="footer__col">
+            <h3>Навигация</h3>
+            <div class="footer__list">
+              <a href="index.html">Главная</a>
+              <a href="catalog.html">Каталог</a>
+              <a href="login.html">Авторизация</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer__note">ЛК: профиль + история покупок + настройки (кнопка смены пароля).</div>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>
+

@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>trash — административная панель</title>
+    <meta name="description" content="Административная панель: добавление нового устройства." />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Перейти к админ‑панели</a>
+
+    <header class="header">
+      <div class="container">
+        <div class="header__bar">
+          <a class="logo" href="index.html" aria-label="trash — главная">
+            <svg class="logo__mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="lgad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#7c3aed" />
+                  <stop offset="1" stop-color="#38bdf8" />
+                </linearGradient>
+              </defs>
+              <rect x="6" y="6" width="52" height="52" rx="18" fill="url(#lgad)" opacity="0.22" />
+              <path d="M20 24h24l-6 20H26z" fill="rgba(229,231,235,.92)" />
+              <path d="M26 24l3-6h6l3 6" fill="rgba(229,231,235,.92)" />
+            </svg>
+            <span class="logo__text">
+              <span class="logo__name">trash</span>
+              <span class="logo__tag">admin</span>
+            </span>
+          </a>
+
+          <nav class="nav" aria-label="Навигация">
+            <div class="nav__links">
+              <a class="nav__link" href="catalog.html">Каталог</a>
+              <a class="nav__link" href="account.html">Личный кабинет</a>
+              <a class="nav__link" href="index.html#search">Поиск</a>
+            </div>
+          </nav>
+
+          <div class="header__actions">
+            <button class="btn" type="button" data-theme-toggle>Тема: <span data-theme-text>Светлая</span></button>
+            <button class="btn burger" type="button" data-burger aria-label="Открыть меню" aria-expanded="false">
+              <svg class="icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="mobile-menu" data-mobile-menu aria-hidden="true">
+          <div class="mobile-menu__inner">
+            <div class="mobile-menu__links">
+              <a href="catalog.html">Каталог</a>
+              <a href="account.html">Личный кабинет</a>
+              <a href="index.html#search">Поиск</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="admin">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h1 class="section__title" style="font-size:22px; margin:0">Административная панель</h1>
+            <p class="section__hint" style="margin:8px 0 0">Форма добавления нового гаджета/устройства.</p>
+          </div>
+          <a class="btn" href="catalog.html">В каталог</a>
+        </div>
+
+        <div class="panel">
+          <div class="panel__body">
+            <h2 class="panel__title" style="font-size:18px">Добавить устройство</h2>
+            <p class="panel__subtitle">Название, категория, изображение, бренд, описание, стоимость.</p>
+
+            <form class="form" action="#" method="post">
+              <div class="two" style="grid-template-columns:1fr">
+                <div class="field">
+                  <label class="label" for="name">Название гаджета/устройства</label>
+                  <input class="input" id="name" name="name" type="text" placeholder="Например: Orbit Air 14" required />
+                </div>
+                <div class="field">
+                  <label class="label" for="category">Категория</label>
+                  <select class="input" id="category" name="category" required>
+                    <option value="" selected disabled>Выберите категорию</option>
+                    <option>Смартфоны</option>
+                    <option>Ноутбуки</option>
+                    <option>Смарт-часы</option>
+                    <option>Наушники</option>
+                    <option>Планшеты</option>
+                    <option>Умный дом</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="two" style="grid-template-columns:1fr">
+                <div class="field">
+                  <label class="label" for="image">Изображение</label>
+                  <input class="input" id="image" name="image" type="file" accept="image/*" required />
+                </div>
+                <div class="field">
+                  <label class="label" for="brand">Компания‑бренд</label>
+                  <input class="input" id="brand" name="brand" type="text" placeholder="NOVA / ORBIT / VOLTIX" required />
+                </div>
+              </div>
+
+              <div class="field">
+                <label class="label" for="desc">Описание</label>
+                <textarea class="input textarea" id="desc" name="desc" placeholder="Коротко и по делу: ключевые преимущества, комплектация, условия." required></textarea>
+              </div>
+
+              <div class="field">
+                <label class="label" for="price">Стоимость</label>
+                <input class="input" id="price" name="price" type="number" min="0" step="10" placeholder="Например: 49990" required />
+              </div>
+
+              <button class="btn btn--primary" type="submit">Добавить</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__col">
+            <h3>Связь</h3>
+            <div class="footer__list">
+              <a href="tel:88005553535">8-800-555-35-35</a>
+              <a href="mailto:trash@zone.ru">trash@zone.ru</a>
+            </div>
+          </div>
+          <div class="footer__col">
+            <h3>Навигация</h3>
+            <div class="footer__list">
+              <a href="index.html">Главная</a>
+              <a href="catalog.html">Каталог</a>
+              <a href="account.html">Личный кабинет</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer__note">Админ‑панель: форма добавления устройства.</div>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>
+

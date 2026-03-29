@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>trash — маркетплейс электроники</title>
+    <meta name="description" content="trash — маркетплейс современной электроники и умных гаджетов: производители, дистрибьюторы, покупатели, сервисные центры." />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Перейти к контенту</a>
+
+    <header class="header">
+      <div class="container">
+        <div class="header__bar">
+          <a class="logo" href="index.html" aria-label="trash — главная">
+            <svg class="logo__mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Логотип trash">
+              <defs>
+                <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#7c3aed" />
+                  <stop offset="1" stop-color="#38bdf8" />
+                </linearGradient>
+              </defs>
+              <rect x="6" y="6" width="52" height="52" rx="18" fill="url(#lg)" opacity="0.22" />
+              <path d="M20 24h24l-6 20H26z" fill="rgba(229,231,235,.92)" />
+              <path d="M26 24l3-6h6l3 6" fill="rgba(229,231,235,.92)" />
+              <rect x="24" y="30" width="16" height="2" fill="rgba(11,15,23,.65)" />
+              <rect x="24" y="35" width="16" height="2" fill="rgba(11,15,23,.65)" />
+            </svg>
+            <span class="logo__text">
+              <span class="logo__name">trash</span>
+              <span class="logo__tag">marketplace</span>
+            </span>
+          </a>
+
+          <nav class="nav" aria-label="Навигация">
+            <div class="nav__links">
+              <a class="nav__link" href="#search">Поиск</a>
+              <a class="nav__link" href="catalog.html">Каталог</a>
+              <a class="nav__link" href="account.html">Личный кабинет</a>
+            </div>
+          </nav>
+
+          <div class="header__actions">
+            <a class="btn btn--ghost" href="login.html" aria-label="Вход">Вход</a>
+            <button class="btn burger" type="button" data-burger aria-label="Открыть меню" aria-expanded="false">
+              <svg class="icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="mobile-menu" data-mobile-menu aria-hidden="true">
+          <div class="mobile-menu__inner">
+            <div class="mobile-menu__links">
+              <a href="#search">Поиск</a>
+              <a href="catalog.html">Каталог товаров</a>
+              <a href="account.html">Личный кабинет</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container">
+          <div class="hero__grid">
+            <div class="hero__panel">
+              <div class="hero__copy">
+                <h1 class="hero__title">Современная электроника — быстро, честно, удобно</h1>
+                <p class="hero__subtitle">Покупайте гаджеты у производителей и дистрибьюторов, получайте поддержку сервисных центров и оформляйте заказы за минуты.</p>
+                <div class="hero__cta">
+                  <a class="btn btn--primary" href="catalog.html">Перейти в каталог</a>
+                  <a class="btn" href="register.html">Регистрация</a>
+                  <a class="btn btn--ghost" href="index-light.html">Светлая версия</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero__panel" data-slider aria-label="Хиты продаж">
+              <div class="slider">
+                <div class="slider__frame">
+                  <div class="slider__slides" data-slider-track>
+                    <article class="slide" data-slide>
+                      <div class="slide__img">
+                        <img src="https://images.unsplash.com/photo-1476357471311-43c0db9fb2b4?auto=format&fit=crop&w=400&q=70" alt="Смартфон Neo X1" width="120" height="120" />
+                      </div>
+                      <div class="slide__meta">
+                        <p class="slide__name">Neo X1</p>
+                        <p class="slide__price">49 990 ₽</p>
+                        <a class="btn btn--primary" href="catalog.html">Купить</a>
+                      </div>
+                    </article>
+                    <article class="slide" data-slide>
+                      <div class="slide__img">
+                        <img src="https://images.unsplash.com/photo-1764755932155-dabbee87df7e?auto=format&fit=crop&w=400&q=70" alt="Ноутбук Orbit Air 14" width="120" height="120" />
+                      </div>
+                      <div class="slide__meta">
+                        <p class="slide__name">Orbit Air 14</p>
+                        <p class="slide__price">89 990 ₽</p>
+                        <a class="btn btn--primary" href="catalog.html">Купить</a>
+                      </div>
+                    </article>
+                    <article class="slide" data-slide>
+                      <div class="slide__img">
+                        <img src="https://images.unsplash.com/photo-1646035511944-16212f180ba7?auto=format&fit=crop&w=400&q=70" alt="Смарт-часы Pulse S" width="120" height="120" />
+                      </div>
+                      <div class="slide__meta">
+                        <p class="slide__name">Pulse S</p>
+                        <p class="slide__price">14 990 ₽</p>
+                        <a class="btn btn--primary" href="catalog.html">Купить</a>
+                      </div>
+                    </article>
+                  </div>
+                </div>
+
+                <div class="slider__controls" aria-label="Управление слайдером">
+                  <div class="dots" aria-label="Индикаторы слайдов">
+                    <button class="dot" type="button" data-dot aria-current="true" aria-label="Слайд 1"></button>
+                    <button class="dot" type="button" data-dot aria-current="false" aria-label="Слайд 2"></button>
+                    <button class="dot" type="button" data-dot aria-current="false" aria-label="Слайд 3"></button>
+                  </div>
+                  <div style="display:flex; gap:10px">
+                    <button class="btn" type="button" data-prev aria-label="Предыдущий слайд">
+                      <svg class="icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path d="M14 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                      Назад
+                    </button>
+                    <button class="btn" type="button" data-next aria-label="Следующий слайд">
+                      Вперёд
+                      <svg class="icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path d="M10 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="search">
+        <div class="container">
+          <div class="section__head">
+            <div>
+              <h2 class="section__title">Быстрый поиск по категориям</h2>
+              <p class="section__hint">Начните вводить категорию — появятся подсказки.</p>
+            </div>
+          </div>
+
+          <div class="hero__panel" style="padding:14px">
+            <div class="quick-search">
+              <div class="field">
+                <label class="label" for="category">Категория</label>
+                <input class="input" id="category" name="category" list="category-suggestions" placeholder="Например: Смартфоны" data-category-input />
+                <datalist id="category-suggestions"></datalist>
+              </div>
+              <button class="btn btn--primary" type="button" data-category-go>Найти</button>
+              <div class="hint-row" aria-label="Популярные категории">
+                <button class="chip" type="button" data-chip="Смартфоны">Смартфоны</button>
+                <button class="chip" type="button" data-chip="Ноутбуки">Ноутбуки</button>
+                <button class="chip" type="button" data-chip="Смарт-часы">Смарт‑часы</button>
+                <button class="chip" type="button" data-chip="Наушники">Наушники</button>
+                <button class="chip" type="button" data-chip="Умный дом">Умный дом</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-label="Преимущества">
+        <div class="container">
+          <div class="section__head">
+            <div>
+              <h2 class="section__title">Почему trash</h2>
+              <p class="section__hint">Минималистично, понятно, без лишних шагов.</p>
+            </div>
+          </div>
+
+          <div class="benefits">
+            <div class="benefit">
+              <div class="benefit__icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12 2l2.4 6.8H22l-5.6 4 2.2 7.2L12 16.4 5.4 20 7.6 12.8 2 8.8h7.6z" fill="currentColor" opacity=".85"/>
+                </svg>
+              </div>
+              <div>
+                <p class="benefit__title">Привлекательные цены</p>
+                <p class="benefit__text">Прямая витрина от производителей и дистрибьюторов.</p>
+              </div>
+            </div>
+            <div class="benefit">
+              <div class="benefit__icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M7 4h10v3H7zM5 7h14v14H5z" fill="currentColor" opacity=".85"/>
+                  <path d="M8 12h8M8 16h6" stroke="#0b0f17" stroke-width="2" stroke-linecap="round" opacity=".6"/>
+                </svg>
+              </div>
+              <div>
+                <p class="benefit__title">Ежемесячные акции</p>
+                <p class="benefit__text">Подборки скидок и лучшие предложения недели.</p>
+              </div>
+            </div>
+            <div class="benefit">
+              <div class="benefit__icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12 2a8 8 0 100 16 8 8 0 000-16z" fill="currentColor" opacity=".85"/>
+                  <path d="M12 6v6l4 2" stroke="#0b0f17" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/>
+                </svg>
+              </div>
+              <div>
+                <p class="benefit__title">Круглосуточная поддержка</p>
+                <p class="benefit__text">Покупателям и компаниям — в любое время.</p>
+              </div>
+            </div>
+            <div class="benefit">
+              <div class="benefit__icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M4 12h12" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                  <path d="M12 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div>
+                <p class="benefit__title">Быстрая покупка</p>
+                <p class="benefit__text">Лаконичная карточка, понятная цена, одна кнопка.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-label="Популярные товары">
+        <div class="container">
+          <div class="section__head">
+            <div>
+              <h2 class="section__title">Популярные товары</h2>
+              <p class="section__hint">5 товаров, которые чаще всего покупают в этом месяце.</p>
+            </div>
+            <a class="btn" href="catalog.html">Весь каталог</a>
+          </div>
+
+          <div class="grid">
+            <article class="card">
+              <div class="card__img"><img src="https://images.unsplash.com/photo-1476357471311-43c0db9fb2b4?auto=format&fit=crop&w=1200&q=70" alt="Neo X1" loading="lazy" referrerpolicy="no-referrer" /></div>
+              <div class="card__body">
+                <p class="card__title">Neo X1</p>
+                <div class="meta">
+                  <span class="tag">Категория: Смартфоны</span>
+                  <span class="tag">Бренд: NOVA</span>
+                  <span class="tag">Наличие: 12 шт.</span>
+                </div>
+                <div class="card__row">
+                  <div>
+                    <div class="price">49 990 ₽</div>
+                    <div class="stock">Доставка 1–3 дня</div>
+                  </div>
+                  <button class="btn btn--primary" type="button">В корзину</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__img"><img src="https://images.unsplash.com/photo-1764755932155-dabbee87df7e?auto=format&fit=crop&w=1200&q=70" alt="Orbit Air 14" loading="lazy" referrerpolicy="no-referrer" /></div>
+              <div class="card__body">
+                <p class="card__title">Orbit Air 14</p>
+                <div class="meta">
+                  <span class="tag">Категория: Ноутбуки</span>
+                  <span class="tag">Бренд: ORBIT</span>
+                  <span class="tag">Наличие: 7 шт.</span>
+                </div>
+                <div class="card__row">
+                  <div>
+                    <div class="price">89 990 ₽</div>
+                    <div class="stock">Для офиса и дома</div>
+                  </div>
+                  <button class="btn btn--primary" type="button">В корзину</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__img"><img src="https://images.unsplash.com/photo-1646035511944-16212f180ba7?auto=format&fit=crop&w=1200&q=70" alt="Pulse S" loading="lazy" referrerpolicy="no-referrer" /></div>
+              <div class="card__body">
+                <p class="card__title">Pulse S</p>
+                <div class="meta">
+                  <span class="tag">Категория: Смарт‑часы</span>
+                  <span class="tag">Бренд: VOLTIX</span>
+                  <span class="tag">Наличие: 19 шт.</span>
+                </div>
+                <div class="card__row">
+                  <div>
+                    <div class="price">14 990 ₽</div>
+                    <div class="stock">Синхронизация 24/7</div>
+                  </div>
+                  <button class="btn btn--primary" type="button">В корзину</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__img"><img src="https://images.unsplash.com/photo-1496957961599-e35b69ef5d7c?auto=format&fit=crop&w=1200&q=70" alt="Wave Pro" loading="lazy" referrerpolicy="no-referrer" /></div>
+              <div class="card__body">
+                <p class="card__title">Wave Pro</p>
+                <div class="meta">
+                  <span class="tag">Категория: Наушники</span>
+                  <span class="tag">Бренд: NOVA</span>
+                  <span class="tag">Наличие: 25 шт.</span>
+                </div>
+                <div class="card__row">
+                  <div>
+                    <div class="price">9 990 ₽</div>
+                    <div class="stock">Шумоподавление</div>
+                  </div>
+                  <button class="btn btn--primary" type="button">В корзину</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__img"><img src="https://images.unsplash.com/photo-1607452258545-943d7243463c?auto=format&fit=crop&w=1200&q=70" alt="Tab One" loading="lazy" referrerpolicy="no-referrer" /></div>
+              <div class="card__body">
+                <p class="card__title">Tab One</p>
+                <div class="meta">
+                  <span class="tag">Категория: Планшеты</span>
+                  <span class="tag">Бренд: ORBIT</span>
+                  <span class="tag">Наличие: 10 шт.</span>
+                </div>
+                <div class="card__row">
+                  <div>
+                    <div class="price">29 990 ₽</div>
+                    <div class="stock">Учёба и работа</div>
+                  </div>
+                  <button class="btn btn--primary" type="button">В корзину</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-label="Наши партнёры">
+        <div class="container">
+          <div class="section__head">
+            <div>
+              <h2 class="section__title">Наши партнёры</h2>
+              <p class="section__hint">Производители и дистрибьюторы, с которыми мы работаем.</p>
+            </div>
+          </div>
+
+          <div class="partners">
+            <div class="partner"><img src="assets/img/partners/nova-mfg.svg" alt="NOVA MFG" loading="lazy" /></div>
+            <div class="partner"><img src="assets/img/partners/orbit-distrib.svg" alt="ORBIT DISTRIB" loading="lazy" /></div>
+            <div class="partner"><img src="assets/img/partners/voltix.svg" alt="VOLTIX" loading="lazy" /></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__col">
+            <h3>Связь</h3>
+            <div class="footer__list">
+              <a href="tel:88005553535">8-800-555-35-35</a>
+              <a href="mailto:trash@zone.ru">trash@zone.ru</a>
+              <button class="btn" type="button" data-theme-toggle>
+                <svg class="icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M12 3a1 1 0 0 1 1 1v1.2a1 1 0 1 1-2 0V4a1 1 0 0 1 1-1zM12 18.8a1 1 0 0 1 1 1V21a1 1 0 1 1-2 0v-1.2a1 1 0 0 1 1-1zM3 12a1 1 0 0 1 1-1h1.2a1 1 0 1 1 0 2H4a1 1 0 0 1-1-1zM18.8 12a1 1 0 0 1 1-1H21a1 1 0 1 1 0 2h-1.2a1 1 0 0 1-1-1z" fill="currentColor" opacity=".85"/>
+                  <path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10z" fill="currentColor" opacity=".55"/>
+                </svg>
+                Тема: <span data-theme-text>Светлая</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="footer__col">
+            <h3>Клиентам</h3>
+            <div class="footer__list">
+              <a href="catalog.html">Каталог</a>
+              <a href="#search">Поиск</a>
+              <a href="account.html">Личный кабинет</a>
+            </div>
+          </div>
+
+          <div class="footer__col">
+            <h3>Партнёрам</h3>
+            <div class="footer__list">
+              <a href="admin.html">Панель администратора</a>
+              <a href="register.html">Регистрация</a>
+              <a href="login.html">Авторизация</a>
+            </div>
+          </div>
+
+          <div class="footer__col">
+            <h3>Навигация по сайту</h3>
+            <div class="footer__list">
+              <a href="index.html">Главная</a>
+              <a href="register.html">Регистрация</a>
+              <a href="login.html">Авторизация</a>
+              <a href="account.html">Личный кабинет</a>
+              <a href="#search">Поиск (якорь)</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer__note">© trash, 2026. Учебный макет маркетплейса электроники.</div>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>
+
